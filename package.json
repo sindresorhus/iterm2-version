@@ -5,11 +5,7 @@
 	"license": "MIT",
 	"repository": "sindresorhus/iterm2-version",
 	"funding": "https://github.com/sponsors/sindresorhus",
-	"author": {
-		"name": "Sindre Sorhus",
-		"email": "sindresorhus@gmail.com",
-		"url": "https://sindresorhus.com"
-	},
+	"author": "Sindre Sorhus <sindresorhus@gmail.com> (https://sindresorhus.com)",
 	"type": "module",
 	"exports": {
 		"types": "./index.d.ts",
@@ -17,15 +13,15 @@
 	},
 	"sideEffects": false,
 	"engines": {
-		"node": ">=20"
+		"node": ">=22"
 	},
 	"scripts": {
-		"test": "xo && ava && tsd"
+		"test": "xo && node --test"
 	},
 	"files": [
 		"index.js",
-		"utilities.js",
-		"index.d.ts"
+		"index.d.ts",
+		"utilities.js"
 	],
 	"keywords": [
 		"iterm2",
@@ -36,12 +32,10 @@
 	],
 	"dependencies": {
 		"app-path": "^4.0.0",
-		"plist": "^5.0.0",
-		"terminal-query": "^0.1.0"
+		"plist": "^6.0.2",
+		"terminal-query": "^0.1.1"
 	},
 	"devDependencies": {
-		"ava": "^6.4.1",
-		"tsd": "^0.33.0",
-		"xo": "^1.2.3"
+		"xo": "^5.0.1"
 	}
 }
